@@ -8,7 +8,7 @@ export const SITE = {
   email: "gradienteolfativo@gmail.com",
   address: "Luanda, Angola",
   // URL base do site (usada em sitemap, og:url e canonical)
-  baseUrl: "https://gradienteolfativo.pages.dev",
+  baseUrl: "https://gradienteolfativo",
   socials: {
     instagram: "https://instagram.com/gradienteolfativo",
     facebook: "https://www.facebook.com/profile.php?id=61591551932048",
