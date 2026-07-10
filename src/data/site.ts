@@ -3,8 +3,8 @@ export const SITE = {
   tagline: "Perfumaria Premium",
   description: "Curadoria olfativa com perfumes originais e inspirados nas marcas mais desejadas.",
   // WhatsApp com DDI Angola (244) — sem '+' e sem espaços (formato wa.me)
-  whatsapp: "244922915992",
-  whatsappDisplay: "+244 922 915 992",
+  whatsapp: "244954859441",
+  whatsappDisplay: "+244 954 859 441",
   email: "gradienteolfativo@gmail.com",
   address: "Luanda, Angola",
   // URL base do site (usada em sitemap, og:url e canonical)
@@ -13,7 +13,7 @@ export const SITE = {
     instagram: "https://instagram.com/gradienteolfativo",
     facebook: "https://www.facebook.com/profile.php?id=61591551932048",
     tiktok: "https://www.tiktok.com/@gradienteolfativo",
-    whatsapp: "https://wa.me/244922915992",
+    whatsapp: "https://wa.me/244954859441",
   },
   currency: "Kz",
 } as const;
