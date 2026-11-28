@@ -46,7 +46,14 @@ for (const p of RAW_PERFUMES) {
     byKey.set(key, p);
   }
 }
-export const PERFUMES: Perfume[] = Array.from(byKey.values());
+
+// A família Intense tem preço único; remove também o preço antigo para não
+// mostrar uma promoção com valor desatualizado nos cartões ou no WhatsApp.
+export const PERFUMES: Perfume[] = Array.from(byKey.values()).map((perfume) =>
+  normalizeName(perfume.name).includes("intense")
+    ? { ...perfume, price: 13000, oldPrice: undefined }
+    : perfume,
+);
 
 // ============= HELPERS =============
 export const formatPrice = (v: number) =>
