@@ -222,17 +222,6 @@ export const feminino: Perfume[] = [
     notes: ["Rosa", "Frutal", "Musk"],
   },
   {
-    id: "f21",
-    name: "Sauvage Woman",
-    brand: "GradienteOlfativo",
-    category: "femininos",
-    price: 14000,
-    oldPrice: 15000,
-    size: "100 ml",
-    image: "/img/mulher/sauvage.png",
-    notes: ["Bergamota", "Ambroxan"],
-  },
-  {
     id: "f22",
     name: "Scandant",
     brand: "GradienteOlfativo",

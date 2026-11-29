@@ -3,17 +3,6 @@ import type { Perfume } from "../perfumes";
 /** Catálogo inspirados — imagens em /public/img/ispirados/. */
 export const inspirados: Perfume[] = [
   {
-    id: "i01",
-    name: "Sauvage Dior",
-    brand: "GradienteOlfativo",
-    category: "inspirados",
-    price: 12000,
-    oldPrice: 12000,
-    size: "100 ml",
-    image: "/img/ispirados/1782822797526.jpg",
-    notes: ["Cítrico", "Amadeirado"],
-  },
-  {
     id: "i02",
     name: "Verssase",
     brand: "GradienteOlfativo",

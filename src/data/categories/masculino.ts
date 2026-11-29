@@ -1,7 +1,6 @@
 import type { Perfume } from "../perfumes";
 
-/**
- * Catálogo masculino — imagens em /public/img/homen/.
+/** Catálogo masculino — imagens em /public/img/homen/.
  * Sempre use caminhos absolutos (iniciando com "/") para funcionarem em qualquer rota.
  */
 export const masculinos: Perfume[] = [
@@ -488,5 +487,15 @@ export const masculinos: Perfume[] = [
     size: "100 ml",
     image: "/img/homen/zarablack.png",
     notes: ["Amadeirado", "Especiarias"],
+  },
+  {
+    id: "m45",
+    name: "Sauvage Dior",
+    brand: "GradienteOlfativo",
+    category: "masculinos",
+    price: 14000,
+    size: "100 ml",
+    image: "/img/ispirados/1782822797526.jpg",
+    notes: ["Cítrico", "Amadeirado"],
   },
 ];
